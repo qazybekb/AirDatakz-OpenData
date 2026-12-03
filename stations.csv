@@ -388,7 +388,7 @@ kgmt_31596906,KGMT Station 31596906,,,KZ,,,Asia/Almaty,reference,kgmt,KazHydroMe
 kgmt_316,"Дамба елді мекені, балық инспекциясының аумағы",Damba vil.,,KZ,46.953111,51.735194,Asia/Atyrau,reference,kgmt,KazHydroMet,True
 kgmt_317,PCP #12,Atyrau,,KZ,47.094444,51.891111,Asia/Atyrau,reference,kgmt,KazHydroMet,True
 kgmt_318,"Балықшы, А. Байжігітов к-сі, 59, «Судоремонтник» стадионы",Atyrau,,KZ,47.083833,51.875083,Asia/Atyrau,reference,kgmt,KazHydroMet,True
-kgmt_319,"Водниково-2 ықм., 5 көше, 27 учаскесі",Atyrau,,KZ,47.051999,51.900666,Asia/Atyrau,reference,kgmt,KazHydroMet,True
+kgmt_319,"Водниково-2 ықм., 5 көше, 27 учаскесі",Atyrau,,KZ,47.051999,51.900666,Asia/Atyrau,reference,kgmt,KazHydroMet,False
 kgmt_32,PCP #8,Atyrau,,KZ,47.096617,51.942701,Asia/Atyrau,reference,kgmt,KazHydroMet,True
 kgmt_320,PCP #15,Atyrau,,KZ,47.116331,51.883991,Asia/Atyrau,reference,kgmt,KazHydroMet,True
 kgmt_32009929,KGMT Station 32009929,,,KZ,,,Asia/Almaty,reference,kgmt,KazHydroMet,False
@@ -917,7 +917,7 @@ waqi_-517546,"Шиелі ауданы, Ш.Есенов көшесі №8, № 12
 waqi_-517555,қала орталығында,,,KZ,43.293388611111,68.289555277778,,government,waqi,Қазгидромет - Kazhydromet,True
 waqi_-517558,"Қаратау ауданы, Қызылсай тұрғын алабы, Омарташы көшесі, 1",,,KZ,42.347777777778,69.71,,government,waqi,Қазгидромет - Kazhydromet,True
 waqi_-517561,"Ғ. Мұратбаев көшесі, 1А",,,KZ,42.5518325,70.006693888889,,government,waqi,Қазгидромет - Kazhydromet,True
-waqi_-517573,"Водниково-2 ықм., 5 көше, 27 учаскесі",,,KZ,47.051999444444,51.900666111111,,government,waqi,Қазгидромет - Kazhydromet,True
+waqi_-517573,"Водниково-2 ықм., 5 көше, 27 учаскесі",,,KZ,47.051999444444,51.900666111111,,government,waqi,Қазгидромет - Kazhydromet,False
 waqi_-517582,Абая (Островского) 13,,,KZ,50.0,83.503052777778,,government,waqi,Қазгидромет - Kazhydromet,True
 waqi_-517585,"Клинка, 7",,,KZ,50.0,83.0,,government,waqi,Қазгидромет - Kazhydromet,True
 waqi_-517675,"Гоголь көшесі, 9, №13 орта мектеп",,,KZ,47.791340555556,67.6865075,,government,waqi,Қазгидромет - Kazhydromet,False

@@ -6999,7 +6999,7 @@
     "station_type": "reference",
     "source": "kgmt",
     "operator": "KazHydroMet",
-    "is_active": true
+    "is_active": false
    },
    "geometry": {
     "type": "Point",
@@ -15279,7 +15279,7 @@
     "station_type": "government",
     "source": "waqi",
     "operator": "Қазгидромет - Kazhydromet",
-    "is_active": true
+    "is_active": false
    },
    "geometry": {
     "type": "Point",
