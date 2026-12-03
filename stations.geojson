@@ -820,6 +820,30 @@
   {
    "type": "Feature",
    "properties": {
+    "station_id": "ag_167429",
+    "name": "Maiak alani",
+    "city": "Almaty",
+    "region": null,
+    "country": "KZ",
+    "lat": 43.336457,
+    "lon": 76.993133,
+    "timezone": "Asia/Tashkent",
+    "station_type": "low_cost",
+    "source": "airgradient",
+    "operator": "Almaty Air Initiative",
+    "is_active": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.993133,
+     43.336457
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "station_id": "ag_167430",
     "name": "AKPTiT kolledj ",
     "city": "Almaty",
@@ -6255,7 +6279,7 @@
     "station_type": "reference",
     "source": "kgmt",
     "operator": "KazHydroMet",
-    "is_active": false
+    "is_active": true
    },
    "geometry": {
     "type": "Point",
@@ -6855,7 +6879,7 @@
     "station_type": "reference",
     "source": "kgmt",
     "operator": "KazHydroMet",
-    "is_active": false
+    "is_active": true
    },
    "geometry": {
     "type": "Point",
@@ -15879,7 +15903,7 @@
     "station_type": "government",
     "source": "waqi",
     "operator": "Қазгидромет - Kazhydromet",
-    "is_active": false
+    "is_active": true
    },
    "geometry": {
     "type": "Point",
@@ -16166,7 +16190,7 @@
     "timezone": null,
     "station_type": "government",
     "source": "waqi",
-    "operator": "World Meteorological Organization - surface synoptic observations (WMO-SYNOP)",
+    "operator": "Tashkent Air Quality Monitor - US Embassy",
     "is_active": true
    },
    "geometry": {
@@ -16334,7 +16358,7 @@
     "timezone": null,
     "station_type": "government",
     "source": "waqi",
-    "operator": "Uzhydromet - Center for Hydrometeorological Service of the Republic of Uzbekistan",
+    "operator": "World Meteorological Organization - surface synoptic observations (WMO-SYNOP)",
     "is_active": true
    },
    "geometry": {

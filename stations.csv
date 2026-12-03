@@ -33,6 +33,7 @@ ag_167422,"Belbulak, №32 mektep",Almaty,,KZ,43.3121,77.098,Asia/Tashkent,low_c
 ag_167423,Asqarov k-si,Almaty,,KZ,43.1952,76.8645,Asia/Tashkent,low_cost,airgradient,Almaty Air Initiative,True
 ag_167424,5-şi şağyn audan ,Almaty,,KZ,43.2337,76.8642,Asia/Tashkent,low_cost,airgradient,Almaty Air Initiative,True
 ag_167428,Şanyraq 2 (Baldáuren k-si) ,Almaty,,KZ,43.2904,76.8507,Asia/Tashkent,low_cost,airgradient,Almaty Air Initiative,True
+ag_167429,Maiak alani,Almaty,,KZ,43.336457,76.993133,Asia/Tashkent,low_cost,airgradient,Almaty Air Initiative,True
 ag_167430,AKPTiT kolledj ,Almaty,,KZ,43.3958,76.9865,Asia/Tashkent,low_cost,airgradient,Almaty Air Initiative,True
 ag_167431,Samğau ş.a. (Kokorai k-si) ,Almaty,,KZ,43.2706,76.8612,Asia/Tashkent,low_cost,airgradient,Almaty Air Initiative,True
 ag_167432,Qazybek bi – Nurmaqov,Almaty,,KZ,43.2537,76.9064,Asia/Tashkent,low_cost,airgradient,Almaty Air Initiative,True
@@ -309,7 +310,7 @@ kgmt_252,PCP #1,Shemonaiha,,KZ,50.627915,81.918053,Asia/Almaty,reference,kgmt,Ka
 kgmt_253,PCP #1,Satpayev,,KZ,47.910100001,67.529447918,Asia/Almaty,reference,kgmt,KazHydroMet,True
 kgmt_254,PCP #1,Zhetikara,,KZ,52.189222,61.198028,Asia/Qostanay,reference,kgmt,KazHydroMet,True
 kgmt_255,PCP #1,Abay town,,KZ,49.633480901,72.854964256,Asia/Almaty,reference,kgmt,KazHydroMet,True
-kgmt_256,PCP #1,Lisakovsk,,KZ,52.547538,62.495819,Asia/Qostanay,reference,kgmt,KazHydroMet,False
+kgmt_256,PCP #1,Lisakovsk,,KZ,52.547538,62.495819,Asia/Qostanay,reference,kgmt,KazHydroMet,True
 kgmt_257,PCP #1,Arkalyk,,KZ,50.249201,66.921237,Asia/Qostanay,reference,kgmt,KazHydroMet,True
 kgmt_258,KGMT Station 258,,,KZ,,,Asia/Qostanay,reference,kgmt,KazHydroMet,True
 kgmt_259,PCP #1,Aiteke-Bi vil.,,KZ,45.827493,62.138322,Asia/Qyzylorda,reference,kgmt,KazHydroMet,True
@@ -380,7 +381,7 @@ kgmt_31,PCP #6,Aktobe,,KZ,50.290375741,57.22209476,Asia/Aqtobe,reference,kgmt,Ka
 kgmt_310,KGMT Station 310,,,KZ,,,Asia/Almaty,reference,kgmt,KazHydroMet,False
 kgmt_311,Шуақты көшесі 91-де,Bestobe vil.,,KZ,52.489202,73.096111,Asia/Almaty,reference,kgmt,KazHydroMet,True
 kgmt_312,KGMT Station 312,,,KZ,,,Asia/Almaty,reference,kgmt,KazHydroMet,False
-kgmt_313,PCP #2,Satpayev,,KZ,47.89897,67.54767,Asia/Almaty,reference,kgmt,KazHydroMet,False
+kgmt_313,PCP #2,Satpayev,,KZ,47.89897,67.54767,Asia/Almaty,reference,kgmt,KazHydroMet,True
 kgmt_314,"Жылыой ауданы, «МГӨБ» индустриалды аймағы ауданы",Kulsary,,KZ,46.942027,53.98525,Asia/Atyrau,reference,kgmt,KazHydroMet,True
 kgmt_315,KGMT Station 315,,,KZ,,,Asia/Almaty,reference,kgmt,KazHydroMet,True
 kgmt_31596906,KGMT Station 31596906,,,KZ,,,Asia/Almaty,reference,kgmt,KazHydroMet,False
@@ -942,7 +943,7 @@ waqi_-531421,"Горький көшесі, 9",,,KZ,50.249612222222,58.4366875,,g
 waqi_-534346,"Ақтөбе облысы Темір ауданы Шұбарши ауылдық округі әкімінің аппараты"" ММ Геоллог к-сі 25д",,,KZ,48.579916666667,57.178694444444,,government,waqi,Қазгидромет - Kazhydromet,True
 waqi_-536164,Майқұдық,,,KZ,49.85318928967,73.18899750611,,government,waqi,Citizen Science project sensor.community,True
 waqi_-538447,к. Б. Даумова (ауданы мәдениет және демалыс саябағының),,,KZ,51.212033888889,51.348908333333,,government,waqi,Қазгидромет - Kazhydromet,False
-waqi_-539074," 3-ші шағын аудан, 23В құрылыс",,,KZ,52.547555,62.494832777778,,government,waqi,Қазгидромет - Kazhydromet,False
+waqi_-539074," 3-ші шағын аудан, 23В құрылыс",,,KZ,52.547555,62.494832777778,,government,waqi,Қазгидромет - Kazhydromet,True
 waqi_-557107,Sodiq Azimov Street,,,UZ,41.30198058008,69.28678840399,,government,waqi,Citizen Science project sensor.community,False
 waqi_-561904,Маяковский және Волынов көш. Қиылысы,,,KZ,53.176315277778,63.607446944444,,government,waqi,Қазгидромет - Kazhydromet,True
 waqi_-572143,Navoi,,,KZ,43.197819050850285,76.88850673561348,,government,waqi,Gaia realtime air quality monitoring network,True
@@ -954,14 +955,14 @@ waqi_1002,Тау самал,,,KZ,43.2058,76.981,,government,waqi,AirKaz.org,Fals
 waqi_1003,Almaty,,,KZ,43.21888062732633,76.93365433699681,,government,waqi,Gaia realtime air quality monitoring network,False
 waqi_108,Жана Кайрат,,,KZ,43.312,77.001,,government,waqi,AirKaz.org,False
 waqi_109,Тулебаева-Курмангазы,,,KZ,43.245,76.95,,government,waqi,AirKaz.org,False
-waqi_11219,"Tashkent US Embassy, Uzbekistan",,,UZ,41.3672,69.2725,,government,waqi,World Meteorological Organization - surface synoptic observations (WMO-SYNOP),True
+waqi_11219,"Tashkent US Embassy, Uzbekistan",,,UZ,41.3672,69.2725,,government,waqi,Tashkent Air Quality Monitor - US Embassy,True
 waqi_11895,"Dushanbe US Embassy, Tajikistan",,,UZ,38.55767,68.77592,,government,waqi,World Meteorological Organization - surface synoptic observations (WMO-SYNOP),True
 waqi_12,Каменское плато,,,KZ,43.177,76.966,,government,waqi,AirKaz.org,False
 waqi_12774,"Almaty, US Embassy, Kazakhstan (Алматы, АҚШ елшілігі)",,,KZ,43.222,76.851,,government,waqi,Almaty Air Quality Monitor - US Embassy,True
 waqi_13da00ff,Microdistrict 7,,,KZ,43.22623028,76.8626019,,government,waqi,uRad Monitor,False
 waqi_14,"Тұран даңғылы 2/1, орталық құтқару станциясы",,,KZ,51.158041944444,71.415435,,government,waqi,Қазгидромет - Kazhydromet,False
 waqi_14722,"Tashkent Chilanzar, Uzbekistan",,,UZ,41.31086,69.24074,,government,waqi,World Meteorological Organization - surface synoptic observations (WMO-SYNOP),True
-waqi_14723,"Tashkent Yunusabad, Uzbekistan",,,UZ,41.328069,69.294476,,government,waqi,Uzhydromet - Center for Hydrometeorological Service of the Republic of Uzbekistan,True
+waqi_14723,"Tashkent Yunusabad, Uzbekistan",,,UZ,41.328069,69.294476,,government,waqi,World Meteorological Organization - surface synoptic observations (WMO-SYNOP),True
 waqi_155,НИИ астрофизики им. В.Г. Фесенкова,,,KZ,43.177126944444,76.966099722222,,government,waqi,Қазгидромет - Kazhydromet,False
 waqi_157,"Розыбакиева, 270",,,KZ,43.214014722222,76.893050833333,,government,waqi,Қазгидромет - Kazhydromet,False
 waqi_159,"Карасу, 6-я, 122",,,KZ,43.338995555556,76.903238611111,,government,waqi,Қазгидромет - Kazhydromet,False
