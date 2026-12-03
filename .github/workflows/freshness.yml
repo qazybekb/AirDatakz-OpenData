@@ -1,8 +1,8 @@
-# Independent health check for the AirData pipeline, running on GitHub (not on the Mac).
+# Independent health check for the AirData pipeline, running on GitHub (not on the AirData server).
 # Fails — and GitHub emails the maintainer — only when something needs a human:
 # no new data for 48 h (in any of a city's main parameters), a city losing more than half of its reporting stations,
-# a source in a city losing more than half of its usual stations, or airdata.kz
-# down / showing data older than 3 days.
+# a source in a city losing more than half of its usual stations (sources with under 5 usual stations in a city:
+# only when the source reported in no city at all that day), or airdata.kz down / showing data older than 3 days.
 name: Data freshness
 
 on:
@@ -26,7 +26,7 @@ jobs:
           hours=$(( ( $(date +%s) - $(date -d "$last" +%s) ) / 3600 ))
           echo "Last Almaty data commit: $last (${hours} h ago)"
           if [ "$hours" -gt 48 ]; then
-            echo "::error::No new data for ${hours} hours. Check the AirData Mac mini: ./airdata status"
+            echo "::error::No new data for ${hours} hours. Check the AirData server (ssh airdata-hetzner): ./airdata status"
             exit 1
           fi
 
@@ -37,6 +37,14 @@ jobs:
           from datetime import date, timedelta
 
           repo, failed = "${{ github.repository }}", False
+
+          # Sources with fewer than SMALL_SOURCE usual stations in a city (KazHydroMet and WAQI in Almaty: 1-3) lose
+          # them to the quality control all the time (dead_low, cluster_outlier), and QC flags change after the fact.
+          # Such a drop is a data state; a broken feed silences the source in every city at once (each is one
+          # country-wide API). So a small source fails the check only when it reported in no city on that day.
+          SMALL_SOURCE = 5
+          small_drops = []      # (city, source, day, now, usual) judged after all cities are read
+          reporting = {}        # day -> sources with at least one clean row in any city
 
           for city in ("almaty", "astana", "karaganda"):
               # Newest local daily value and city-wide station coverage. Checked on PM2.5 when the city has clean
@@ -108,6 +116,7 @@ jobs:
 
                       if station_id and source:
                           day_source_stations.setdefault(d, {}).setdefault(source, set()).add(station_id)
+                          reporting.setdefault(d, set()).add(source)
 
               if not day_source_stations:
                   print("  source coverage check skipped (no hourly station rows)")
@@ -154,11 +163,22 @@ jobs:
                   print(f"  source {source}: stations on {complete_utc}: {now} (usual {usual:.0f})")
 
                   if usual > 0 and (now == 0 or now < 0.5 * usual):
+                      if usual < SMALL_SOURCE:
+                          small_drops.append((city, source, complete_utc, now, usual))
+                          continue
                       print(
                           f"::error::{city}: source {source} reported {now} stations on {complete_utc} "
                           f"(usual {usual:.0f})"
                       )
                       failed = True
+
+          for city, source, day, now, usual in small_drops:
+              if source in reporting.get(day, ()):
+                  print(f"::warning::{city}: source {source} reported {now} stations on {day} (usual {usual:.0f}); "
+                        f"it still reports in other cities, so this is quality control, not a broken feed")
+              else:
+                  print(f"::error::source {source} reported in no city on {day} ({city}: usual {usual:.0f} stations)")
+                  failed = True
 
           sys.exit(1 if failed else 0)
           PY
