@@ -14044,6 +14044,30 @@
   {
    "type": "Feature",
    "properties": {
+    "station_id": "oaq_6552331",
+    "name": "Maiak alani",
+    "city": null,
+    "region": null,
+    "country": "KZ",
+    "lat": 43.336457,
+    "lon": 76.993133,
+    "timezone": null,
+    "station_type": "government",
+    "source": "openaq",
+    "operator": "AirGradient",
+    "is_active": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.993133,
+     43.336457
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "station_id": "oaq_7094",
     "name": "Astana",
     "city": null,
@@ -16190,7 +16214,7 @@
     "timezone": null,
     "station_type": "government",
     "source": "waqi",
-    "operator": "Tashkent Air Quality Monitor - US Embassy",
+    "operator": "World Meteorological Organization - surface synoptic observations (WMO-SYNOP)",
     "is_active": true
    },
    "geometry": {
