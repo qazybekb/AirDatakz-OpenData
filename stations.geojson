@@ -3759,7 +3759,7 @@
     "station_type": "low_cost",
     "source": "airgradient",
     "operator": "Arai",
-    "is_active": false
+    "is_active": true
    },
    "geometry": {
     "type": "Point",
