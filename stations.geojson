@@ -3729,8 +3729,8 @@
     "city": "Karaganda",
     "region": null,
     "country": "KZ",
-    "lat": 49.81778108177264,
-    "lon": 73.1057446623018,
+    "lat": 49.81749,
+    "lon": 73.1062,
     "timezone": "Asia/Almaty",
     "station_type": "low_cost",
     "source": "airgradient",
@@ -3740,8 +3740,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     73.1057446623018,
-     49.81778108177264
+     73.1062,
+     49.81749
     ]
    }
   },
@@ -3753,8 +3753,8 @@
     "city": "Karaganda",
     "region": null,
     "country": "KZ",
-    "lat": 49.799822,
-    "lon": 73.135734,
+    "lat": 49.799255,
+    "lon": 73.134672,
     "timezone": "Asia/Almaty",
     "station_type": "low_cost",
     "source": "airgradient",
@@ -3764,8 +3764,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     73.135734,
-     49.799822
+     73.134672,
+     49.799255
     ]
    }
   },
@@ -16214,7 +16214,7 @@
     "timezone": null,
     "station_type": "government",
     "source": "waqi",
-    "operator": "Tashkent Air Quality Monitor - US Embassy",
+    "operator": "World Meteorological Organization - surface synoptic observations (WMO-SYNOP)",
     "is_active": true
    },
    "geometry": {
