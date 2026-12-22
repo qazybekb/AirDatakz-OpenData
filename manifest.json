@@ -2,16 +2,16 @@
  "config_hash": "0b50b0632effb81f6ad2d6a05e9922fef152a3b4c19b5e9dbd171ca3c41c58a5",
  "files": [
   {
-   "bytes": 3986873,
+   "bytes": 3987792,
    "path": "almaty/co.csv.gz",
-   "rows": 377712,
-   "sha256": "f3b14257207d525bb2c8328b564e7f4314dd53edc60abfbde40e1ced4b9a661c"
+   "rows": 377792,
+   "sha256": "b587ea6b7c0e7f789ecccfeb7080b736aba560ae13a337e193c647686756a0ff"
   },
   {
-   "bytes": 35372,
+   "bytes": 35392,
    "path": "almaty/daily/co.csv.gz",
-   "rows": 1894,
-   "sha256": "503dc8c16cdb6b73a4943ea8f26c7b05803058748911d0e69efd1ba6d6286136"
+   "rows": 1895,
+   "sha256": "b66c2cb8c5a7d9339d8ca07c493af82c61f9ab6bbc82486134efd7f4e034c8c4"
   },
   {
    "bytes": 1035,
@@ -20,16 +20,16 @@
    "sha256": "7725753e0fb3602c9f08430266aa32702ffba144d9f51887810f11c8189ccb4b"
   },
   {
-   "bytes": 27394,
+   "bytes": 27401,
    "path": "almaty/daily/no.csv.gz",
-   "rows": 1857,
-   "sha256": "c845819385e96e653171f61a21570f921ed18449994c21b86bfbda33981f95b8"
+   "rows": 1858,
+   "sha256": "c14c7633b1142eda20dbeed2810f91ce7e9d7f82686982c668ee09a6f0ff0a6e"
   },
   {
-   "bytes": 28655,
+   "bytes": 28661,
    "path": "almaty/daily/no2.csv.gz",
-   "rows": 1894,
-   "sha256": "a143e4a0fbbebd2966825bb06a34a66d31dce4eaf76def83e826eb93964f9b6c"
+   "rows": 1895,
+   "sha256": "11f3003f27a94dd0177ac62ccef1cc6e9333f3af6dbb30ba778df973b70d6047"
   },
   {
    "bytes": 611,
@@ -38,22 +38,22 @@
    "sha256": "404208aaae47b8e99f50ec90435c17d8974bea1e5e3e0e04d0e94c53b9becc9f"
   },
   {
-   "bytes": 28186,
+   "bytes": 28185,
    "path": "almaty/daily/pm10.csv.gz",
-   "rows": 1897,
-   "sha256": "3dfb65861448b751ec29c5195ebfc3f96c607d1ccdd3722959fc0e38a4201419"
+   "rows": 1898,
+   "sha256": "19b2dde4a6f4b3cd9817ab9d1cf4a88c7aea9cd04654930528a5f8333d81e127"
   },
   {
-   "bytes": 52715,
+   "bytes": 52731,
    "path": "almaty/daily/pm25.csv.gz",
-   "rows": 3446,
-   "sha256": "21f1316ff6d87433810058947db5735b1c97ebd5629e6086efc2a18d228cdcab"
+   "rows": 3447,
+   "sha256": "57344b505cb21df485e710a926832c3029406a25919a1f686d8749ff447f1e0a"
   },
   {
-   "bytes": 26399,
+   "bytes": 26412,
    "path": "almaty/daily/so2.csv.gz",
-   "rows": 1894,
-   "sha256": "168422a6c9c725629646f34c85c5f4ea26a96af2c9e4b4237553735a14d46e9e"
+   "rows": 1895,
+   "sha256": "422cfddc9f71652c302c512725af1f6c4c5b35516642ceb1029f215fce500633"
   },
   {
    "bytes": 12757,
@@ -68,16 +68,16 @@
    "sha256": "49f95fe8667f3f09cf86a1a9387b2e889cc97dfec5a3bc5e2a0f61910d408bcc"
   },
   {
-   "bytes": 3013659,
+   "bytes": 3013802,
    "path": "almaty/no.csv.gz",
-   "rows": 348982,
-   "sha256": "fcbe990eb5b7c2bba765409794a64992d09fa1ba08be690a2006ce12924ada8e"
+   "rows": 349005,
+   "sha256": "7f712ae31b51f091e922d42395e17804dc5ea5c97a2f0f4304a59911a3f6bf13"
   },
   {
-   "bytes": 3364116,
+   "bytes": 3364260,
    "path": "almaty/no2.csv.gz",
-   "rows": 370918,
-   "sha256": "6377e45fdbfaa68fa768274b5028eee3f8addead104b3e379e8114d453a24121"
+   "rows": 370941,
+   "sha256": "55fdff73c1eac88efc8c228cce239b1e61927552f4281c925bb13e235d74999c"
   },
   {
    "bytes": 13414,
@@ -86,22 +86,22 @@
    "sha256": "930867d6e977d565eb56cfc64e7bd1504be71ca6123f70a4c9f9edfa0ddc9fa5"
   },
   {
-   "bytes": 3760641,
+   "bytes": 3761055,
    "path": "almaty/pm10.csv.gz",
-   "rows": 368490,
-   "sha256": "97e125cc89fb4283213de55cb82c33f7b0d367e8dd9fb80599787bd4c07e0c39"
+   "rows": 368536,
+   "sha256": "7cb8dd543dc629f9b6e245a4b67c516f50a2d860cff5010a3a6114fb622e3584"
   },
   {
-   "bytes": 8227313,
+   "bytes": 8258964,
    "path": "almaty/pm25.csv.gz",
-   "rows": 857407,
-   "sha256": "275493e559f8e079b4928158a34ac9211b7ce0173c3c704f5e586b2da361281c"
+   "rows": 860788,
+   "sha256": "781d4e00a002bb44933297a0cbae9e91f7d37d89fb145b497e1e226f9b8cb70e"
   },
   {
-   "bytes": 2382461,
+   "bytes": 2383027,
    "path": "almaty/so2.csv.gz",
-   "rows": 304750,
-   "sha256": "2fcfbfdc60cf482f1135a3f0b70d4eb33d6150ff25b64883bad57ed031a7d124"
+   "rows": 304822,
+   "sha256": "7418ed3865dc547406a9de86783cd2091cee35aca425e824cec5d87ad4be7487"
   },
   {
    "bytes": 440662,
@@ -110,22 +110,22 @@
    "sha256": "a6b031a0c76ccc09daf23d5ba87f15071dc784dacfd18e1b5f9957a1b747e339"
   },
   {
-   "bytes": 3637855,
+   "bytes": 3639595,
    "path": "astana/co.csv.gz",
-   "rows": 326757,
-   "sha256": "cbe7e3d725e902ff07ea4fa75733f995ce2b89b6151242edfbb437fef80b58a3"
+   "rows": 326901,
+   "sha256": "0d8227fbaede710ee19496533d037fb1db9fa6d7a4cf70592c522171017860f5"
   },
   {
-   "bytes": 46894,
+   "bytes": 46912,
    "path": "astana/daily/co.csv.gz",
-   "rows": 2559,
-   "sha256": "d90ffd0a5a88b1634f743943d363d29bcbd732fe86ae60cab2669b3a4940ef7c"
+   "rows": 2560,
+   "sha256": "e62e75c4ad8c8e81506185764210876b6e01c413fafe477e27775a479ad0e9b2"
   },
   {
-   "bytes": 26609,
+   "bytes": 26622,
    "path": "astana/daily/h2s.csv.gz",
-   "rows": 2160,
-   "sha256": "bbb0b0ff9357f4eb5ad395548d2967316488fb9af5298a9bf7f5aae3f8b15045"
+   "rows": 2161,
+   "sha256": "80c28f73f2fdf458fb8a3161694b5f1518def304f7af026b32959d45b86f6acd"
   },
   {
    "bytes": 909,
@@ -134,52 +134,52 @@
    "sha256": "554074620bb322ede6efa5e62628c7df3f6ccfe43d9409fef0c1e2cf2df39e47"
   },
   {
-   "bytes": 36799,
+   "bytes": 36813,
    "path": "astana/daily/no.csv.gz",
-   "rows": 2557,
-   "sha256": "d30fc609cfecaa52e5be1938c8e2e6fbd0d01c6e613998fdb18254e8b7868954"
+   "rows": 2558,
+   "sha256": "c63ad8e7dd564d3102f0e3928ecd6b122ff99e590f5bea5f77b68eb3e7addffb"
   },
   {
-   "bytes": 38145,
+   "bytes": 38158,
    "path": "astana/daily/no2.csv.gz",
-   "rows": 2556,
-   "sha256": "e29909dfee911ab7610ab1b1375dbeaacee8daa06980f369e556054cd5b49d8f"
+   "rows": 2557,
+   "sha256": "fbd0585f9516701a219b5a44ded23436d7d9bf5596a46f94b79e16e47a4a977e"
   },
   {
-   "bytes": 2263,
+   "bytes": 2279,
    "path": "astana/daily/o3.csv.gz",
-   "rows": 134,
-   "sha256": "2a336841bc308c8b452fc0ccf870cf2a8fba1c0a33421126313345bd088a9618"
+   "rows": 135,
+   "sha256": "10ee6c6e9fe24d8f9417a9988d44546ed5714e3d2be0724ad6e6211dfa83b42d"
   },
   {
-   "bytes": 34958,
+   "bytes": 34971,
    "path": "astana/daily/pm10.csv.gz",
-   "rows": 2556,
-   "sha256": "8c499fe9e518f11836b60329b074a10b6ea2c7cced39885b3adef8dc82aa2c3a"
+   "rows": 2557,
+   "sha256": "5af45a47f8935fee46a147b9d70067c8aa35822f8f850e5e79987f58da1675b5"
   },
   {
-   "bytes": 35570,
+   "bytes": 35583,
    "path": "astana/daily/pm25.csv.gz",
-   "rows": 2913,
-   "sha256": "4f0ae8b77e69ac251961b5c0ac6e9c7af3105bdab034d84cb3a7ad23bae0d8bd"
+   "rows": 2914,
+   "sha256": "e794b9c6702228722665ec756db81d951cec8862dadd39ff6b5af3487b487653"
   },
   {
-   "bytes": 38114,
+   "bytes": 38124,
    "path": "astana/daily/so2.csv.gz",
-   "rows": 2559,
-   "sha256": "26f29ff2a740e842dabad3ed9305630f7b2d5b2dcbae15ecfa62c1ac082f5c96"
+   "rows": 2560,
+   "sha256": "20979bb2900fe97dcdeb634b95081ed67ccd2458b01ee43bf0021f70ab1560ee"
   },
   {
-   "bytes": 13232,
+   "bytes": 13237,
    "path": "astana/daily/tsp.csv.gz",
-   "rows": 1522,
-   "sha256": "0839e08b9656a480bf23e540ac2acee149cfb07a2d6a73089edad07d7862b979"
+   "rows": 1523,
+   "sha256": "a1fdf98eacc06a12759437204dad4dd20e70e50b7830c490043e020438a74e20"
   },
   {
-   "bytes": 1349425,
+   "bytes": 1350253,
    "path": "astana/h2s.csv.gz",
-   "rows": 182133,
-   "sha256": "4d20ca10e13495999a6d00100cf256dbc2dc043de34acd768cf55f853933bbdf"
+   "rows": 182229,
+   "sha256": "7f54697c732bb0bb5c9241010c3c6a99b1d4c4eb0fe46f5327934fb79f2889d1"
   },
   {
    "bytes": 21565,
@@ -188,46 +188,46 @@
    "sha256": "bee77925ce8862693414b759dbe97b53702d17d9d2e6e5564572c3f97b8ca3f1"
   },
   {
-   "bytes": 2303847,
+   "bytes": 2304839,
    "path": "astana/no.csv.gz",
-   "rows": 265918,
-   "sha256": "3ffb55a3d88a2053f59d8ddc724a25c6c2247a99a7f225478312c79507aaebce"
+   "rows": 266014,
+   "sha256": "42828da5d1588f69eac98acac0874698562076f7c78b99dadc9f8c10c7c308a8"
   },
   {
-   "bytes": 2350158,
+   "bytes": 2351177,
    "path": "astana/no2.csv.gz",
-   "rows": 254078,
-   "sha256": "a3d515c3320c65516e5481c51143a7db384ba517fb9898bb6ad34d349b249a93"
+   "rows": 254174,
+   "sha256": "ed41b50aa23f736f0dcf20dae70476ca9f4250d15527645d5914251ced34e79d"
   },
   {
-   "bytes": 85356,
+   "bytes": 86117,
    "path": "astana/o3.csv.gz",
-   "rows": 8217,
-   "sha256": "9b5b497e439792e783acf7c3c06459722d55da1a1a355861714c2673fb861731"
+   "rows": 8289,
+   "sha256": "49635da6ed720a8c4da3f2ad364c60bdbff106c79808395852c07b8b395220a9"
   },
   {
-   "bytes": 1994019,
+   "bytes": 1994972,
    "path": "astana/pm10.csv.gz",
-   "rows": 210941,
-   "sha256": "ce2ea8c7b62edf2965fcc48db0b03d7ebe90990d0fa51a6825bcb7c1b8c2dffe"
+   "rows": 211037,
+   "sha256": "5c936a4ff266316a03f314b19077a702047ec1b5c650d95c0e1c365ad6df910b"
   },
   {
-   "bytes": 1598828,
+   "bytes": 1599749,
    "path": "astana/pm25.csv.gz",
-   "rows": 182320,
-   "sha256": "0c9aaa2fe3b350cd724d50fdccf92318041c9c467b317548700e9021bcd6a2f5"
+   "rows": 182416,
+   "sha256": "7cadd96c6841c94ba0f3380b9b9d1a780a289f7be7b18bcb56a22137e11eae4d"
   },
   {
-   "bytes": 2703604,
+   "bytes": 2705020,
    "path": "astana/so2.csv.gz",
-   "rows": 304297,
-   "sha256": "d8adfd99157b75910ce49786355cd589319b8efdc228c467280e355819381148"
+   "rows": 304441,
+   "sha256": "d998be28ced0c6ffdb9eb348a77651682538c1345cb2627745caa76cbda054ec"
   },
   {
-   "bytes": 390676,
+   "bytes": 390887,
    "path": "astana/tsp.csv.gz",
-   "rows": 41945,
-   "sha256": "023d1f066e6dcd9a85cd80bf231ca4dc71f1793e417702c1d95cb8a488733b3b"
+   "rows": 41969,
+   "sha256": "4b9e24e0558b2422059c854628bfc71c0b9de9a7c241f45f21a543065e3185e0"
   },
   {
    "bytes": 158939,
@@ -236,10 +236,10 @@
    "sha256": "ecf6940739545e37d6e0b72046a6beb6b80fb84a54e2b4e77a8b6be16cb10d7e"
   },
   {
-   "bytes": 1383034,
+   "bytes": 1383843,
    "path": "karaganda/co.csv.gz",
-   "rows": 125146,
-   "sha256": "a3705d54d2831e6094ab486363017aa5e73db6bd62508ed9f71906d7561a70de"
+   "rows": 125218,
+   "sha256": "1b89abbe32771d744e5f0a2f2e655fcd6f77a63a02089ecd86dc121f8348902c"
   },
   {
    "bytes": 2938,
@@ -248,16 +248,16 @@
    "sha256": "9f2f114e2bdfef983263b39cda7688bde550f7f19ac83c15a5528341c177d50a"
   },
   {
-   "bytes": 16286,
+   "bytes": 16292,
    "path": "karaganda/daily/co.csv.gz",
-   "rows": 2078,
-   "sha256": "a63dce4417951c714de70524ff89055477884d8db9f8155a107fbf789dcba770"
+   "rows": 2079,
+   "sha256": "e0cbfd89381bc2d9ef4d5f9f30ad189540df82438fa2172af4f48ea8419033a4"
   },
   {
-   "bytes": 11227,
+   "bytes": 11231,
    "path": "karaganda/daily/h2s.csv.gz",
-   "rows": 2077,
-   "sha256": "1c03ec2e4fe00efff0e299b6814054332596620a71bda77d931dd4e371d8230d"
+   "rows": 2078,
+   "sha256": "3152e65a2cf7b325af955b74a648bbea5d61054bdde2cb492ac80df55fc2de02"
   },
   {
    "bytes": 2912,
@@ -266,16 +266,16 @@
    "sha256": "b85ddfaf6eaf8ec5c0ce22921d69ab237f06b356f726b63e891c546cbca00951"
   },
   {
-   "bytes": 12865,
+   "bytes": 12871,
    "path": "karaganda/daily/no.csv.gz",
-   "rows": 2071,
-   "sha256": "5868b0b9f1ef11fb5e15d9b05c398a8b347df0af5c09559fe1c53b765963bf6d"
+   "rows": 2072,
+   "sha256": "82cef8a11ccc59ceda107994541c30e42332e87e163d3b6e2e1af64e6815af75"
   },
   {
-   "bytes": 13121,
+   "bytes": 13126,
    "path": "karaganda/daily/no2.csv.gz",
-   "rows": 2077,
-   "sha256": "3a0e4dab7084459dca24a1fc0781528f7782cb202fc1477f99658a15a14afa00"
+   "rows": 2078,
+   "sha256": "1c03e94912ec07c178cb0d04cb939cd16af6ea933094d62aa48d518324ebf640"
   },
   {
    "bytes": 3515,
@@ -290,16 +290,16 @@
    "sha256": "786d3be1ad22c4b7f978f6001004575c49dbdc1a94756b5e63cbae6cb5d26ac3"
   },
   {
-   "bytes": 6023,
+   "bytes": 6030,
    "path": "karaganda/daily/pm25.csv.gz",
-   "rows": 903,
-   "sha256": "a0febb435140e186c65a79031461a8ccd756fcb3af17d7a0636acc0041ebc6f5"
+   "rows": 904,
+   "sha256": "0b6d348e84972b2a5f4401910003b07512715b17ae35679d6a5ad7296b77fabb"
   },
   {
-   "bytes": 12582,
+   "bytes": 12588,
    "path": "karaganda/daily/so2.csv.gz",
-   "rows": 2078,
-   "sha256": "4b57d21e7e45e0b7dd5d092c1fd5673548a790e576b89c2419bdd727ace9a7a9"
+   "rows": 2079,
+   "sha256": "bd8122a99d3731f3da76feb765dfc1ad5fd8661878cfdac26e0fcc260795cef4"
   },
   {
    "bytes": 2602,
@@ -314,10 +314,10 @@
    "sha256": "589f539a796c79989caa3b21ea34fb4d08f9353e4c3a147ae589bbb081cae022"
   },
   {
-   "bytes": 688829,
+   "bytes": 688968,
    "path": "karaganda/h2s.csv.gz",
-   "rows": 107508,
-   "sha256": "1830bcef822636d312445a6789ac0f23bd75d65539fc9b183b5a510c6ab8da8d"
+   "rows": 107532,
+   "sha256": "b34500b101539c917a5f7eda793b1705098bdee2d1377fd91c1d5c01b5b75a4f"
   },
   {
    "bytes": 110896,
@@ -326,16 +326,16 @@
    "sha256": "cd23804b573bbf05cd4a0e8c163c45efbc4ba1780e6905f897126b9978d42c61"
   },
   {
-   "bytes": 763305,
+   "bytes": 763998,
    "path": "karaganda/no.csv.gz",
-   "rows": 91095,
-   "sha256": "3fa8aca7abcdcd526fec8f2075593ce0725e1b225e02b2a75b6d7c557b4238ce"
+   "rows": 91169,
+   "sha256": "62ffad3e0b5fffbfde67322b38c7bdbebff0887b7822142c448272e05e5c4b32"
   },
   {
-   "bytes": 1017487,
+   "bytes": 1017927,
    "path": "karaganda/no2.csv.gz",
-   "rows": 111596,
-   "sha256": "e5faf10d0da70c2b0f3ab39dd87750af17be85db40d2f35ccc326d11b3abec67"
+   "rows": 111642,
+   "sha256": "5ea0faade76cfef5d0963ce6407e9485d0565229fbe0b563095ddf6a0706b09d"
   },
   {
    "bytes": 178323,
@@ -350,16 +350,16 @@
    "sha256": "f82325159ea7fbac6cfa6d86da53406c644babb8ca0fb609f393ec89dc44e35d"
   },
   {
-   "bytes": 323342,
+   "bytes": 324621,
    "path": "karaganda/pm25.csv.gz",
-   "rows": 37212,
-   "sha256": "4a016623db507bb96e1bfa125a5da3bcb7bea8c33700ee10d348cae17efb4e6a"
+   "rows": 37350,
+   "sha256": "79ba7c35292fbad3994d04fd179bcf0c962b40bd8697582df154c569149dec40"
   },
   {
-   "bytes": 812660,
+   "bytes": 812823,
    "path": "karaganda/so2.csv.gz",
-   "rows": 106703,
-   "sha256": "a5a53fd478e5c39ca2bedd6c1410a5df0ccbf77bdccbd38c028996321baeb5cd"
+   "rows": 106727,
+   "sha256": "6bfc2280a7180b6cfb1cf88dad35dbf340c1a1073022c33d91cf45c6109fd91b"
   },
   {
    "bytes": 90054,
@@ -380,10 +380,10 @@
    "sha256": "f48560312bae86906f9b4befa73a0d835786c30ed82df1833757e5e887c4ad73"
   },
   {
-   "bytes": 60503090,
+   "bytes": 60552390,
    "path": "rest_of_kz/co.csv.gz",
-   "rows": 4325084,
-   "sha256": "1a59793f9c8cddfaa61bf63dfadd5aacf7677b906a7c6286c075082708b7afd9"
+   "rows": 4328265,
+   "sha256": "f8721cff9fc183d84a1118bf827b83852345057bab587116ae767cc68d9f273e"
   },
   {
    "bytes": 2462,
@@ -392,16 +392,16 @@
    "sha256": "f0bf1055d1e87a3d4c10648155356c531dff9ac7ba79d41ddff0d30a984d5427"
   },
   {
-   "bytes": 628103,
+   "bytes": 628512,
    "path": "rest_of_kz/daily/co.csv.gz",
-   "rows": 98456,
-   "sha256": "8ea51cf06bbd9118c62bf590be5384c4ae180f38be45714565addbe463b8156c"
+   "rows": 98519,
+   "sha256": "bacc6f820316967a30ca237ceac09d3cb97ebe7e141397a100be7a16555aad86"
   },
   {
-   "bytes": 297878,
+   "bytes": 298054,
    "path": "rest_of_kz/daily/h2s.csv.gz",
-   "rows": 63136,
-   "sha256": "af3e7edfa6db8ca07e03087f31e9fff13c89480626837912cb5e91c72f6e1fe7"
+   "rows": 63176,
+   "sha256": "d9d5bc579f0064ad2bf9586db05906ed479f3d9eedc3799d21cab175981fc49b"
   },
   {
    "bytes": 8380,
@@ -410,46 +410,46 @@
    "sha256": "2267f5d5e57116798821518f0f0801419dadec1ee3775d82b19d53295e9399c9"
   },
   {
-   "bytes": 230700,
+   "bytes": 230805,
    "path": "rest_of_kz/daily/no.csv.gz",
-   "rows": 46781,
-   "sha256": "3a721116749e0b21acd93820cbdb74421597fdecb37452344b6725752991c458"
+   "rows": 46802,
+   "sha256": "b576268f527f269d9da7e36b2ca5bc8e6d4ef8a2a7e7d843fb4bb0d4d203c855"
   },
   {
-   "bytes": 453679,
+   "bytes": 453930,
    "path": "rest_of_kz/daily/no2.csv.gz",
-   "rows": 81740,
-   "sha256": "ca6772131602eaa6a1b9128c440eabf4f940f1fbcc2c4b1c296ed0917ac37349"
+   "rows": 81786,
+   "sha256": "62502557245472dfe3dfb0227508bca04e9da646e96781a8536e3e6cd9f1dca4"
   },
   {
-   "bytes": 30253,
+   "bytes": 30377,
    "path": "rest_of_kz/daily/o3.csv.gz",
-   "rows": 5701,
-   "sha256": "b797a2e17a7df2ba40e39c3e85cbcaa6eee41b5e1fc1e260228fd52bc8a37cc3"
+   "rows": 5726,
+   "sha256": "d71ca1e8e0d4b6598d88b86505c5967c35f7c95bc58dd177992b1f6857301f17"
   },
   {
-   "bytes": 292716,
+   "bytes": 292847,
    "path": "rest_of_kz/daily/pm10.csv.gz",
-   "rows": 53187,
-   "sha256": "3de6d107250884aca003e90d51ad29aed7f9d0ebf4c58f00d6c7f4b204c834ea"
+   "rows": 53212,
+   "sha256": "ca55f41c5a7f86ae3907b49ad92c4405b5c4f77dc7b9fb6f717710b367cd8fe8"
   },
   {
-   "bytes": 271282,
+   "bytes": 271390,
    "path": "rest_of_kz/daily/pm2_5.csv.gz",
-   "rows": 50241,
-   "sha256": "5f477b00997cb7649467c051624e07c87a2f77c56da942cf2ba4ec5bc8ecef17"
+   "rows": 50259,
+   "sha256": "03a164bda9aebb22e4b97e89e994d4c57764675ead741a7e5c1d1e4a4c24d2e2"
   },
   {
-   "bytes": 43463,
+   "bytes": 43479,
    "path": "rest_of_kz/daily/pmtot.csv.gz",
-   "rows": 8251,
-   "sha256": "8239b2e5d931dc11380821cdddf703c777c09bea7d38cdb50f085a9c786f90dd"
+   "rows": 8254,
+   "sha256": "bf45a6b5ea52a29ca8c7e1741da13775e67904ffc453b24b7c038ed0792f4b58"
   },
   {
-   "bytes": 467332,
+   "bytes": 467643,
    "path": "rest_of_kz/daily/so2.csv.gz",
-   "rows": 88790,
-   "sha256": "529801c4857cb4c73d3f4b0b470900277792411c345dd47df3e4b9f06c7e5580"
+   "rows": 88849,
+   "sha256": "303fbc0123402b8210541ece533aa7f0e59883ebe3362635fb8f29761edef0fb"
   },
   {
    "bytes": 2384,
@@ -458,10 +458,10 @@
    "sha256": "f143b50e78bf5be517d1030598c24ffc203838ef055728b33df7300bf9ebadd9"
   },
   {
-   "bytes": 30034820,
+   "bytes": 30064159,
    "path": "rest_of_kz/h2s.csv.gz",
-   "rows": 2660422,
-   "sha256": "a590b823f2f14caac237c3b52c1efb3eee2afd9b98f95161f7a8039d958c1435"
+   "rows": 2662690,
+   "sha256": "9141453fe48157d90f3cd5543543152f1df99fb4cc867fa7ea18ebc51931132f"
   },
   {
    "bytes": 193031,
@@ -470,46 +470,46 @@
    "sha256": "3cf370e2f2c7a6ddd5d47654c96d52197c2232be018744b6724f47a10f43d4be"
   },
   {
-   "bytes": 20809594,
+   "bytes": 20822319,
    "path": "rest_of_kz/no.csv.gz",
-   "rows": 1649416,
-   "sha256": "625e11af8d8fca5b18d4425863f0363bab1999991ba3a297bbcfac4beef2e122"
+   "rows": 1650310,
+   "sha256": "7e3e945012900373e66068b949069f460f5e0adfed25387dd24ca4eb6a3667f0"
   },
   {
-   "bytes": 58571042,
+   "bytes": 58611480,
    "path": "rest_of_kz/no2.csv.gz",
-   "rows": 4405809,
-   "sha256": "cc8f4cbbc5df564a6dd300e841ad31d26ab7db31d99240eb169a1d31f1cd9e94"
+   "rows": 4408525,
+   "sha256": "206b719a846554ca214379fd0a98645b3618b0b5ef8675820057c4f15e57961f"
   },
   {
-   "bytes": 2623463,
+   "bytes": 2643817,
    "path": "rest_of_kz/o3.csv.gz",
-   "rows": 209392,
-   "sha256": "2d61b6a2c93a4ca477d584461bcb96b8e38b3a1f876df3175a8fd35ae9bcc419"
+   "rows": 210883,
+   "sha256": "b988747be731073ab3a83841d55d26bf0e631e2afa8f4818c6b28e0a9845ed72"
   },
   {
-   "bytes": 39969300,
+   "bytes": 39992248,
    "path": "rest_of_kz/pm10.csv.gz",
-   "rows": 3325554,
-   "sha256": "c4770f67dafcd3c8715df8b9447bab123d92c2cc82ce0430765e171b1db2ae88"
+   "rows": 3327047,
+   "sha256": "ceb395e110b59ab829a3cea9269d89dc3617dae7f215c65ced2e0cbe4d8d4990"
   },
   {
-   "bytes": 38370477,
+   "bytes": 38390142,
    "path": "rest_of_kz/pm2_5.csv.gz",
-   "rows": 3324208,
-   "sha256": "7916bbe4477151e0bec5d8d053ea7663ff5f1864e6437b1d1d2076dfe6891d37"
+   "rows": 3325532,
+   "sha256": "63fd7aac5ddeed601c95f4accabcdc7bdf7b6cee22442de08626dea5fa66e3c5"
   },
   {
-   "bytes": 2818509,
+   "bytes": 2819989,
    "path": "rest_of_kz/pmtot.csv.gz",
-   "rows": 189671,
-   "sha256": "d04147eb230b9a9a699c495f07f6cd3c862489b4d42ae16438fd49bac139461c"
+   "rows": 189754,
+   "sha256": "0546f6a3c8a0c5870a2c861fa8e2f618670147babc05032e127a6b2db33906c9"
   },
   {
-   "bytes": 46692665,
+   "bytes": 46727586,
    "path": "rest_of_kz/so2.csv.gz",
-   "rows": 3707875,
-   "sha256": "57361c32550d54b4b091cf0621ae886a244fbd10fe54cab84f864ffb5a58f8b8"
+   "rows": 3710586,
+   "sha256": "4b18c7d4ffb5325a6fae138bf845e8fb8e44b4e8b41240b9317acf660892d729"
   },
   {
    "bytes": 83543,
@@ -524,26 +524,26 @@
    "sha256": "71f7ba4822f299c95d37598775ba5877f61c1a352adc93ce8f1d728a5e0235f9"
   },
   {
-   "bytes": 124999,
+   "bytes": 124964,
    "path": "stations.csv",
    "rows": 1186,
-   "sha256": "ead48bf3e7b2b881c17f8e821b6df49d2d1746f3fb833110c14a20b741dd75fa"
+   "sha256": "f74789a3b8e6e0274293baaf2167048a3983987c8d08b6f607a5431658991eb4"
   },
   {
-   "bytes": 431974,
+   "bytes": 431938,
    "path": "stations.geojson",
    "rows": 904,
-   "sha256": "1ec0c2ce3370ea25307322b8ec2599d116622d339f1f5738f75564dfc8fac829"
+   "sha256": "493541232de7a62669c7b2a4495da40ac45e91842f43e555cf8c1d37c9b2822d"
   }
  ],
  "git_sha": "d7af950fbe191387b638012ea189d1bf7b2dcd6e",
  "schema_version": 1,
  "sources": {
-  "airgradient": "2026-12-21T21:00:00+00:00",
+  "airgradient": "2026-12-22T21:00:00+00:00",
   "airkaz": "2020-12-30T18:00:00+00:00",
-  "kgmt": "2026-12-21T20:00:00+00:00",
+  "kgmt": "2026-12-22T20:00:00+00:00",
   "kgmt_auto": "2022-04-30T17:00:00+00:00",
   "openaq": "2026-03-18T21:00:00+00:00",
-  "waqi": "2026-12-21T21:00:00+00:00"
+  "waqi": "2026-12-22T21:00:00+00:00"
  }
 }
