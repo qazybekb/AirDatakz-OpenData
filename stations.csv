@@ -21,6 +21,7 @@ ag_167264,Vagjanov - Jansugurov k-si ,Almaty,,KZ,43.3054,76.9312,Asia/Tashkent,l
 ag_167265,Jas Qanat,Almaty,,KZ,43.3251,76.9866,Asia/Tashkent,low_cost,airgradient,Almaty Air Initiative,True
 ag_167266,"Qyzylqaırat , №19 mektep gimnaziya",Almaty,,KZ,43.303307,77.185303,Asia/Tashkent,low_cost,airgradient,Almaty Air Initiative,True
 ag_167267,№163 litsei,Almaty,,KZ,43.2204,76.9544,Asia/Tashkent,low_cost,airgradient,Almaty Air Initiative,True
+ag_167268,AKTİM kolledj ,Almaty,,KZ,43.335161,76.960911,Asia/Tashkent,low_cost,airgradient,Almaty Air Initiative,True
 ag_167269,Hunter shooting club,Almaty,,KZ,43.383170386230546,76.98219747156817,Asia/Tashkent,low_cost,airgradient,Almaty Air Initiative,True
 ag_167270,Altai 2,Almaty,,KZ,43.3503,76.9888,Asia/Tashkent,low_cost,airgradient,Almaty Air Initiative,True
 ag_167271,Sharipov St.- Raimbek St. cross,Almaty,,KZ,43.2456,76.8348,Asia/Tashkent,low_cost,airgradient,Almaty Air Initiative,True
@@ -158,6 +159,7 @@ ag_201861,TSS,Karaganda,,KZ,49.81749,73.1062,Asia/Almaty,low_cost,airgradient,Ar
 ag_203227,Kulkibayeva,Karaganda,,KZ,49.799255,73.134672,Asia/Almaty,low_cost,airgradient,Arai,True
 ag_203232,Erzhanova ,Karaganda,,KZ,49.7964731,73.0798604,Asia/Almaty,low_cost,airgradient,Arai,True
 ag_203337,Erubaeva,Karaganda,,KZ,49.811882547269164,73.08911947608608,Asia/Almaty,low_cost,airgradient,Arai,True
+ag_210931,Kompot,Almaty,,KZ,43.249601,76.964398,Asia/Tashkent,low_cost,airgradient,Almaty Air Initiative,True
 airkaz_1,Сейфуллина - Дулатова (TS225957),Almaty,,KZ,43.313,76.939,Asia/Almaty,low_cost,airkaz,AirKaz,False
 airkaz_10,Тулебаева-Джамбула,Almaty,,KZ,43.248,76.949,Asia/Almaty,low_cost,airkaz,AirKaz,False
 airkaz_104,Сатпаева-Луганского (TS485314),Almaty,,KZ,43.241,76.96,Asia/Almaty,low_cost,airkaz,AirKaz,False
@@ -956,14 +958,14 @@ waqi_1002,Тау самал,,,KZ,43.2058,76.981,,government,waqi,AirKaz.org,Fals
 waqi_1003,Almaty,,,KZ,43.21888062732633,76.93365433699681,,government,waqi,Gaia realtime air quality monitoring network,False
 waqi_108,Жана Кайрат,,,KZ,43.312,77.001,,government,waqi,AirKaz.org,False
 waqi_109,Тулебаева-Курмангазы,,,KZ,43.245,76.95,,government,waqi,AirKaz.org,False
-waqi_11219,"Tashkent US Embassy, Uzbekistan",,,UZ,41.3672,69.2725,,government,waqi,Tashkent Air Quality Monitor - US Embassy,True
+waqi_11219,"Tashkent US Embassy, Uzbekistan",,,UZ,41.3672,69.2725,,government,waqi,World Meteorological Organization - surface synoptic observations (WMO-SYNOP),True
 waqi_11895,"Dushanbe US Embassy, Tajikistan",,,UZ,38.55767,68.77592,,government,waqi,World Meteorological Organization - surface synoptic observations (WMO-SYNOP),True
 waqi_12,Каменское плато,,,KZ,43.177,76.966,,government,waqi,AirKaz.org,False
 waqi_12774,"Almaty, US Embassy, Kazakhstan (Алматы, АҚШ елшілігі)",,,KZ,43.222,76.851,,government,waqi,Almaty Air Quality Monitor - US Embassy,True
 waqi_13da00ff,Microdistrict 7,,,KZ,43.22623028,76.8626019,,government,waqi,uRad Monitor,False
 waqi_14,"Тұран даңғылы 2/1, орталық құтқару станциясы",,,KZ,51.158041944444,71.415435,,government,waqi,Қазгидромет - Kazhydromet,False
 waqi_14722,"Tashkent Chilanzar, Uzbekistan",,,UZ,41.31086,69.24074,,government,waqi,World Meteorological Organization - surface synoptic observations (WMO-SYNOP),True
-waqi_14723,"Tashkent Yunusabad, Uzbekistan",,,UZ,41.328069,69.294476,,government,waqi,Uzhydromet - Center for Hydrometeorological Service of the Republic of Uzbekistan,True
+waqi_14723,"Tashkent Yunusabad, Uzbekistan",,,UZ,41.328069,69.294476,,government,waqi,World Meteorological Organization - surface synoptic observations (WMO-SYNOP),True
 waqi_155,НИИ астрофизики им. В.Г. Фесенкова,,,KZ,43.177126944444,76.966099722222,,government,waqi,Қазгидромет - Kazhydromet,False
 waqi_157,"Розыбакиева, 270",,,KZ,43.214014722222,76.893050833333,,government,waqi,Қазгидромет - Kazhydromet,False
 waqi_159,"Карасу, 6-я, 122",,,KZ,43.338995555556,76.903238611111,,government,waqi,Қазгидромет - Kazhydromet,False

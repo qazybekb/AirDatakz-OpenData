@@ -532,6 +532,30 @@
   {
    "type": "Feature",
    "properties": {
+    "station_id": "ag_167268",
+    "name": "AKTİM kolledj ",
+    "city": "Almaty",
+    "region": null,
+    "country": "KZ",
+    "lat": 43.335161,
+    "lon": 76.960911,
+    "timezone": "Asia/Tashkent",
+    "station_type": "low_cost",
+    "source": "airgradient",
+    "operator": "Almaty Air Initiative",
+    "is_active": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.960911,
+     43.335161
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "station_id": "ag_167269",
     "name": "Hunter shooting club",
     "city": "Almaty",
@@ -3814,6 +3838,30 @@
     "coordinates": [
      73.08911947608608,
      49.811882547269164
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "station_id": "ag_210931",
+    "name": "Kompot",
+    "city": "Almaty",
+    "region": null,
+    "country": "KZ",
+    "lat": 43.249601,
+    "lon": 76.964398,
+    "timezone": "Asia/Tashkent",
+    "station_type": "low_cost",
+    "source": "airgradient",
+    "operator": "Almaty Air Initiative",
+    "is_active": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.964398,
+     43.249601
     ]
    }
   },
@@ -16214,7 +16262,7 @@
     "timezone": null,
     "station_type": "government",
     "source": "waqi",
-    "operator": "Tashkent Air Quality Monitor - US Embassy",
+    "operator": "World Meteorological Organization - surface synoptic observations (WMO-SYNOP)",
     "is_active": true
    },
    "geometry": {
@@ -16382,7 +16430,7 @@
     "timezone": null,
     "station_type": "government",
     "source": "waqi",
-    "operator": "Uzhydromet - Center for Hydrometeorological Service of the Republic of Uzbekistan",
+    "operator": "World Meteorological Organization - surface synoptic observations (WMO-SYNOP)",
     "is_active": true
    },
    "geometry": {
