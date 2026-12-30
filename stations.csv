@@ -389,7 +389,7 @@ kgmt_315,KGMT Station 315,,,KZ,,,Asia/Almaty,reference,kgmt,KazHydroMet,False
 kgmt_31596906,KGMT Station 31596906,,,KZ,,,Asia/Almaty,reference,kgmt,KazHydroMet,False
 kgmt_316,"Дамба елді мекені, балық инспекциясының аумағы",Damba vil.,,KZ,46.953111,51.735194,Asia/Atyrau,reference,kgmt,KazHydroMet,True
 kgmt_317,PCP #12,Atyrau,,KZ,47.094444,51.891111,Asia/Atyrau,reference,kgmt,KazHydroMet,True
-kgmt_318,"Балықшы, А. Байжігітов к-сі, 59, «Судоремонтник» стадионы",Atyrau,,KZ,47.083833,51.875083,Asia/Atyrau,reference,kgmt,KazHydroMet,True
+kgmt_318,"Балықшы, А. Байжігітов к-сі, 59, «Судоремонтник» стадионы",Atyrau,,KZ,47.083833,51.875083,Asia/Atyrau,reference,kgmt,KazHydroMet,False
 kgmt_319,"Водниково-2 ықм., 5 көше, 27 учаскесі",Atyrau,,KZ,47.051999,51.900666,Asia/Atyrau,reference,kgmt,KazHydroMet,False
 kgmt_32,PCP #8,Atyrau,,KZ,47.096617,51.942701,Asia/Atyrau,reference,kgmt,KazHydroMet,True
 kgmt_320,PCP #15,Atyrau,,KZ,47.116331,51.883991,Asia/Atyrau,reference,kgmt,KazHydroMet,True
@@ -939,7 +939,7 @@ waqi_-518458,Шуақты көшесі 91-де,,,KZ,52.4892025,73.096111111111,,
 waqi_-519196,"Жамбыл Жабаев көшесі 64 ""А""",,,KZ,49.471694444444,57.422832777778,,government,waqi,Қазгидромет - Kazhydromet,True
 waqi_-520300,Abay avenue,,,KZ,43.226,76.862,,government,waqi,Citizen Science project sensor.community,True
 waqi_-521803,"Сырдария көшесі, 3",,,KZ,47.097383055556,51.944210555556,,government,waqi,Қазгидромет - Kazhydromet,True
-waqi_-525592,"Балықшы, А. Байжігітов к-сі, 59, «Судоремонтник» стадионы",,,KZ,47.083833055556,51.875083333333,,government,waqi,Қазгидромет - Kazhydromet,True
+waqi_-525592,"Балықшы, А. Байжігітов к-сі, 59, «Судоремонтник» стадионы",,,KZ,47.083833055556,51.875083333333,,government,waqi,Қазгидромет - Kazhydromet,False
 waqi_-525652,"Дамба елді мекені, балық инспекциясының аумағы",,,KZ,46.953111111111,51.735194444444,,government,waqi,Қазгидромет - Kazhydromet,True
 waqi_-527422,"Бородин к-сі, №144 үйдің ауданы",,,KZ,53.228382222222,63.630640277778,,government,waqi,Қазгидромет - Kazhydromet,True
 waqi_-531421,"Горький көшесі, 9",,,KZ,50.249612222222,58.4366875,,government,waqi,Қазгидромет - Kazhydromet,True
